@@ -16,8 +16,8 @@ Git · GitLab CI · Jenkins · TestIT · Jira / YouTrack / Яндекс Трек
 |---|---|
 | [URLtoJSON-parser](https://github.com/Umbra-Ignis-0/URLtoJSON-parser) | C++ и libcurl: массовая проверка микроразметки JSON-LD по списку URL. Рабочая QA-утилита, около 1000 страниц за прогон |
 | [TestUMD](https://github.com/Umbra-Ignis-0/TestUMD) | Unity: каталог 3D-моделей, которые загружаются с сервера и собираются во время работы (тестовое задание) |
-| [GameDesign](https://github.com/Umbra-Ignis-0/GameDesign) | Дизайн-документ и план игры «Дебош», вступление к миру «The Inner Monster» |
-| [Disorderly](https://github.com/Umbra-Ignis-0/Disorderly) | Unity: учебный проект «Дебош», Московский Политех |
+| [GameDesign](https://github.com/Umbra-Ignis-0/GameDesign) | Диздоки «Дебош», нарративный дизайн и лидерство в команде The Inner Monster, тестовое World Poker Club |
+| [Disorderly](https://github.com/Umbra-Ignis-0/Disorderly) | Unity/C#: учебный roguelike-платформер «Дебош» с генерацией комнат, боем, противниками и наградами |
 
 Рабочие автотесты лежат в закрытом контуре компании, поэтому их здесь нет.
 
